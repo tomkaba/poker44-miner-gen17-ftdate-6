@@ -1,0 +1,31 @@
+{
+    "schema_version": "1",
+    "open_source": true,
+    "model_name": "poker44_gen17_ftdate_6",
+    "model_version": "gen17-pre6-ft-date",
+    "framework": "python-numpy-logistic-stacked",
+    "license": "MIT",
+    "repo_url": "https://github.com/tomkaba/poker44-miner-gen17-ftdate-6",
+    "repo_commit": "4324938ed9b208c3621e281e3e05820d5835aac7",
+    "inference_mode": "local",
+    "training_data_statement": "Derived from benchmark-supervised fine-tuning of the pre-6 hand-level scoring stack on benchmark groundtruth with date holdout validation.",
+    "data_attestation": "This stage uses benchmark groundtruth only with date-based holdout validation and does not use validator-private human data.",
+    "private_data_attestation": "This stage does not use validator-private human data.",
+    "implementation_files": [
+        "models/hand_model.npz",
+        "models/chunk_aggregator_model.npz",
+        "models/score_chunk.py",
+        "models/feature_extractor_frozen.py",
+        "neurons/miner.py",
+        "poker44/__init__.py",
+        "poker44/base/miner.py",
+        "poker44/base/neuron.py",
+        "poker44/miner_heuristics.py",
+        "poker44/utils/config.py",
+        "poker44/utils/misc.py",
+        "poker44/utils/model_manifest.py",
+        "poker44/validator/synapse.py"
+    ],
+    "implementation_sha256": "3ee2d867b7dd20d0c39c9cc945cda8c6197bcdfd6abcffb13487b167b3ac9af4",
+    "notes": "Gen17 ftdate-6 runtime classifier with benchmark-supervised date-holdout fine-tuned pre-6 hand and chunk models."
+}
